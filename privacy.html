@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Privacy Policy — The Cutaway</title></head>
+<body style="max-width:640px;margin:2rem auto;font-family:system-ui;line-height:1.6">
+<h1>Privacy Policy</h1>
+<p><strong>Last updated:</strong> May 9, 2026</p>
+
+<h2>1. Overview</h2>
+<p>The Cutaway ("we") operates a TikTok integration solely for publishing AI-generated educational videos to our own creator account. We do not offer this integration as a public service and do not onboard third-party users.</p>
+
+<h2>2. Data we access</h2>
+<p>When the account owner authorizes our app via TikTok Login Kit, we receive:</p>
+<ul>
+  <li><strong>Open ID</strong> — a TikTok-issued identifier used to authenticate API calls.</li>
+  <li><strong>Access &amp; refresh tokens</strong> — stored encrypted at rest using libsodium (XSalsa20-Poly1305) in a local secrets database. Never transmitted to third parties.</li>
+  <li><strong>Creator info</strong> — privacy level options and posting limits, queried per-upload and not stored.</li>
+</ul>
+
+<h2>3. Data we do NOT collect</h2>
+<p>We do not collect, store, or process personal data from any TikTok viewer, follower, or third-party user. We do not use cookies, analytics, or tracking on any website.</p>
+
+<h2>4. Data retention</h2>
+<p>OAuth tokens are retained only while the integration is active. The account owner can revoke access at any time via <a href="https://www.tiktok.com/setting/manage-app-permissions">TikTok's app permissions page</a>, which invalidates all stored tokens.</p>
+
+<h2>5. Security</h2>
+<p>All secrets are encrypted with libsodium before storage. The encryption key is stored with filesystem permissions restricted to the operator (chmod 0600). No secrets are committed to version control or transmitted over the network except to TikTok's OAuth endpoints over TLS.</p>
+
+<h2>6. Contact</h2>
+<p>Questions: open an issue at <a href="https://github.com/thecutaway">github.com/thecutaway</a>.</p>
+</body>
+</html>
